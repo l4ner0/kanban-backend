@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:kanbandb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop # crea las tablas al iniciar, las borra al apagar
+    show-sql: true # ver las queries en consola (util para debug)
+    database-platform: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: true # http://localhost:8080/h2-console para ver la BD
